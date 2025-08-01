@@ -6,16 +6,17 @@
  *
  *
  *  ***************/
-// enum customer_Names{
-//     william,
-//     John,
-//     Andy,
-//     Mary
-// }
-// console.log("William number is: " + customer_Names.william);  //William number is: 0
-// console.log("John number is: " + customer_Names.John);     // John number is: 1
-// console.log("Andy number is: " + customer_Names.Andy);       //Andy number is: 2
-// console.log("Mary number is: " + customer_Names.Mary);        //MAry number is: 3
+var customer_Names;
+(function (customer_Names) {
+    customer_Names[customer_Names["william"] = 0] = "william";
+    customer_Names[customer_Names["John"] = 1] = "John";
+    customer_Names[customer_Names["Andy"] = 2] = "Andy";
+    customer_Names[customer_Names["Mary"] = 3] = "Mary";
+})(customer_Names || (customer_Names = {}));
+console.log("William number is: " + customer_Names.william); //William number is: 0
+console.log("John number is: " + customer_Names.John); // John number is: 1
+console.log("Andy number is: " + customer_Names.Andy); //Andy number is: 2
+console.log("Mary number is: " + customer_Names.Mary); //MAry number is: 3
 // enum CustomerNames_1{
 //     william = 101,
 //     John = 201,

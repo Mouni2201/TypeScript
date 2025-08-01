@@ -7,16 +7,16 @@
  * 
  *  ***************/
 
-// enum customer_Names{
-//     william,
-//     John,
-//     Andy,
-//     Mary
-// }
-// console.log("William number is: " + customer_Names.william);  //William number is: 0
-// console.log("John number is: " + customer_Names.John);     // John number is: 1
-// console.log("Andy number is: " + customer_Names.Andy);       //Andy number is: 2
-// console.log("Mary number is: " + customer_Names.Mary);        //MAry number is: 3
+enum customer_Names{
+    william,
+    John,
+    Andy,
+    Mary
+}
+console.log("William number is: " + customer_Names.william);  //William number is: 0
+console.log("John number is: " + customer_Names.John);     // John number is: 1
+console.log("Andy number is: " + customer_Names.Andy);       //Andy number is: 2
+console.log("Mary number is: " + customer_Names.Mary);        //MAry number is: 3
 
 
 // enum CustomerNames_1{
